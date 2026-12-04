@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.npm-cache/
+.qa/
+.ffmpeg.zip
+ffmpeg-*-essentials_build/
+.analysis.rgb
+.contact.png
+.poses.png
+.reference.png
+__pycache__/

@@ -1,0 +1,20 @@
+{
+  "name": "wild-character",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.15.0" },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test tests/animation.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "media": "python scripts/media/character.py"
+  },
+  "devDependencies": {
+    "playwright-core": "1.61.1",
+    "typescript": "5.9.3",
+    "vite": "7.3.5"
+  }
+}

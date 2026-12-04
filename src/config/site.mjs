@@ -1,0 +1,16 @@
+export const copy = {
+  brand: 'WILD.',
+  title: 'WILD. — Stay curious. Think wild.',
+  headlineFirst: 'Stay curious.',
+  headlineSecond: 'Think wild.',
+  description: 'A different perspective changes everything.',
+  experience: 'The experience',
+  perspective: 'Our perspective',
+  primary: 'Explore the experience',
+  secondary: 'Discover more',
+  introLabel: 'A change of perspective',
+  interaction: 'Move your cursor',
+  editorialTitle: 'Curiosity looks good on you.',
+  editorialBody: 'A glance can change the way you see a scene. WILD. is a small experiment in paying attention, told through a sharp-dressed jaguar, a cup of coffee, and a look that follows your lead.',
+  back: 'Back to the experience',
+};
